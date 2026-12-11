@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surfing w El Médano</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: #1d2b36;
+      background: #fdf8ef;
+    }
+    header {
+      background: linear-gradient(135deg, #0a7ea4, #19b5c9);
+      color: #fff;
+      text-align: center;
+      padding: 5rem 1rem 4rem;
+    }
+    header h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+    header p { font-size: 1.2rem; opacity: .9; margin-top: .5rem; }
+    nav {
+      background: #07556e;
+      text-align: center;
+      padding: .75rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 .8rem;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 860px; margin: 0 auto; padding: 2rem 1rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 { color: #0a7ea4; margin-bottom: .75rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.2rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    }
+    .card h3 { margin-bottom: .4rem; }
+    ul { padding-left: 1.3rem; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #07556e;
+      color: #cfe9f1;
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏄 Surfing w El Médano</h1>
+    <p>Wiatr, fale i słońce na południu Teneryfy</p>
+  </header>
+
+  <nav>
+    <a href="#o-miejscu">O miejscu</a>
+    <a href="#spoty">Spoty</a>
+    <a href="#sezon">Sezon</a>
+    <a href="#porady">Porady</a>
+  </nav>
+
+  <main>
+    <section id="o-miejscu">
+      <h2>O miejscu</h2>
+      <p>
+        El Médano to niewielkie miasteczko na południowo-wschodnim wybrzeżu Teneryfy,
+        niedaleko lotniska Tenerife Sur. Dzięki stałemu wiatrowi uważane jest za jedną
+        z europejskich stolic windsurfingu i kitesurfingu. Są tu też fale dla zwykłych
+        surferów, a wokół wulkaniczny krajobraz z górą Montaña Roja.
+      </p>
+    </section>
+
+    <section id="spoty">
+      <h2>Najpopularniejsze spoty</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Playa del Médano</h3>
+          <p>Długa plaża w centrum miasteczka. Dobra na naukę windsurfingu i kitesurfingu oraz szkoły i wypożyczalnie.</p>
+        </div>
+        <div class="card">
+          <h3>El Cabezo</h3>
+          <p>Znany spot przy Montaña Roja, z falą i wiatrem. Bardziej dla zaawansowanych.</p>
+        </div>
+        <div class="card">
+          <h3>La Tejita</h3>
+          <p>Szeroka, dzika plaża za Montaña Roja. Sporo miejsca i dobre warunki dla kitesurferów.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sezon">
+      <h2>Sezon i warunki</h2>
+      <ul>
+        <li><strong>Wiatr:</strong> najsilniejszy i najbardziej stabilny latem, zwykle od późnej wiosny do września.</li>
+        <li><strong>Fale:</strong> zależą od swellu, więc przed wejściem do wody sprawdź prognozę.</li>
+        <li><strong>Woda:</strong> około 18–24°C w ciągu roku, wystarczy cienka pianka lub lycra.</li>
+        <li><strong>Pogoda:</strong> słonecznie przez większość roku.</li>
+      </ul>
+    </section>
+
+    <section id="porady">
+      <h2>Praktyczne porady</h2>
+      <ul>
+        <li>Początkujący niech zaczną od lekcji w lokalnej szkole.</li>
+        <li>Zawsze sprawdzaj prognozę wiatru i fali oraz kierunek wiatru (offshore bywa niebezpieczny).</li>
+        <li>Uważaj na skały i jeżowce przy wejściu do wody.</li>
+        <li>Używaj kremu z filtrem, słońce na Wyspach Kanaryjskich jest mocne.</li>
+        <li>Szanuj innych: pierwszeństwo na fali ma osoba najbliżej piku.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Moja pierwsza strona · El Médano, Teneryfa
+  </footer>
+
+</body>
+</html>
